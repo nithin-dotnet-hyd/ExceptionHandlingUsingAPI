@@ -1,0 +1,6 @@
+@ExceptionHandlingUsingAPI_HostAddress = http://localhost:5293
+
+GET {{ExceptionHandlingUsingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

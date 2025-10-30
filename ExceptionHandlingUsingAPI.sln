@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomException", "ExceptionHandlingUsingAPI\CustomException.csproj", "{E24A4669-1319-4315-81D3-4A1AFD6EDEED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuiltInExceptionHandling", "BuiltInExceptionHandling\BuiltInExceptionHandling.csproj", "{DA99D24A-8C3D-4B75-970D-B8EC25858333}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ILoggerExceptionHandling", "ILoggerExceptionHandling\ILoggerExceptionHandling.csproj", "{148904B2-ED0D-4564-B25C-17D178186A2A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E24A4669-1319-4315-81D3-4A1AFD6EDEED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E24A4669-1319-4315-81D3-4A1AFD6EDEED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E24A4669-1319-4315-81D3-4A1AFD6EDEED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E24A4669-1319-4315-81D3-4A1AFD6EDEED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA99D24A-8C3D-4B75-970D-B8EC25858333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA99D24A-8C3D-4B75-970D-B8EC25858333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA99D24A-8C3D-4B75-970D-B8EC25858333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA99D24A-8C3D-4B75-970D-B8EC25858333}.Release|Any CPU.Build.0 = Release|Any CPU
+		{148904B2-ED0D-4564-B25C-17D178186A2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{148904B2-ED0D-4564-B25C-17D178186A2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{148904B2-ED0D-4564-B25C-17D178186A2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{148904B2-ED0D-4564-B25C-17D178186A2A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E634F74C-D075-4ECB-BEE3-BFA09F646869}
+	EndGlobalSection
+EndGlobal
